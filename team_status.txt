@@ -1,1 +1,2 @@
 "Initial Team Status" 
+Team working on version 1.0 release. - updated from GitHub UI
